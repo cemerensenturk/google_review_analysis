@@ -1,0 +1,8 @@
+playwright
+pandas
+vaderSentiment
+wordcloud
+matplotlib
+streamlit
+apify-client
+deep-translator
